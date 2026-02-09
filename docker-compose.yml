@@ -1,0 +1,11 @@
+services:
+  bot-agent:
+    build: .
+    container_name: social_post_generator
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+    restart: always
